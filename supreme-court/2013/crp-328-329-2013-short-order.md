@@ -1,0 +1,69 @@
+---
+court: "Supreme Court of Pakistan"
+date: 2013-01-01
+number: "crp 328-329 2013 short order"
+url: "https://web.archive.org/web/20160910120109id_/http://www.supremecourt.gov.pk/web/user_files/File/crp_328-329_2013_short_order.pdf"
+source: "Supreme Court of Pakistan (supremecourt.gov.pk), copy kept by the Internet Archive (web.archive.org)"
+date_basis: "year only"
+page: "http://www.supremecourt.gov.pk/web/user_files/File/crp_328-329_2013_short_order.pdf"
+---
+
+# crp 328-329 2013 short order
+
+crp 328-329 2013 short order (Supreme Court of Pakistan, 2013-01-01)
+
+IN THE SUPREME COURT OF PAKISTAN (REVIEW JURISDICTION)
+
+PRESENT: MR. JUSTICE TASSADUQ HUSSAIN JILLANI, HCJ MR. JUSTICE NASIR-UL-MULK MR. JUSTICE JAWWAD S. KHAWAJA MR. JUSTICE ANWAR ZAHEER JAMALI MR. JUSTICE KHILJI ARIF HUSSAIN MR. JUSTICE MIAN SAQIB NISAR MR. JUSTICE ASIF SAEED KHAN KHOSA MR. JUSTICE SARMAD JALAL OSMANY MR. JUSTICE AMIR HANI MUSLIM MR. JUSTICE IJAZ AHMED CHAUDHRY MR. JUSTICE GULZAR AHMED MR. JUSTICE SH. AZMAT SAEED MR. JUSTICE IQBAL HAMEEDUR RAHMAN MR. JUSTICE MUSHIR ALAM
+
+CIVIL REVIEW PETITION NOs. 328 & 329 OF 2013 IN CONSTITUTION PETITION NOs. 8 & 9 OF 2009
+
+General (R) Parvez Musharraf
+
+(In both cases)
+
+… Petitioner
+
+VERSUS
+
+1. Nadeem Ahmed (Advocate) and another (In CRP 328/2013)
+
+2. Sindh High Court Bar Association through
+
+its Secretary and others
+
+(In CRP 329/2013)
+
+… Respondents
+
+For the Petitioner:
+
+Syed Sharif ud Din Pirzada, Sr. ASC assisted by Ch. Faisal Hussain, Advocate
+
+Raja Muhammad Ibrahim Satti, Sr. ASC assisted by Shazia Yasin, Advocate & Mr. osman Ibrahim, Advocate
+
+Dr. Khalid Ranjha, Sr. ASC Mr. Ahmed Raza Kasuri, Sr. ASC Barrister Muhammad Ali Saif, ASC Syed Zafar Abbas Naqvi, AOR
+
+For the Respondent (1): Mr. Rasheed A. Rizwi, ASC/Caveator Mr. Asim Iqbal, Secretary Sindh High Court Bar Association
+(In CRP 329/2013)
+
+Date of Hearing:
+
+28, 29 & 30.01.2014
+
+SHORT ORDER
+
+For reasons to be recorded later in the detailed
+
+judgment, we find the review petitions filed by petitioner General
+
+
+CIVIL REVIEW PETITION NOs. 328 & 329 OF 2013 IN
+
+2
+
+CONSTITUTION PETITION NOs. 8 & 9 OF 2009
+
+(R) Parvez Musharraf to be barred by time and the precedent case law cited in this behalf to be distinguishable. Even otherwise, we have considered the submissions made on merits. The grounds urged by the petitioner’s learned counsel neither fall within the purview of review jurisdiction nor tenable on merit to warrant interference in the judgment under challenge. Both the petitions filed by him are accordingly dismissed.
+
+Islamabad, the 30th of January, 2014 Approved For Reporting Khurram
