@@ -1,0 +1,79 @@
+---
+court: "Islamabad High Court"
+date: 2014-04-15
+number: "Criminal Miscellaneous-42-2014"
+url: "https://mis.ihc.gov.pk/attachments/judgements/CRIMINAL-MISC-42-M-2014_________________637203333758737336.pdf"
+source: "Islamabad High Court, judgments register (mis.ihc.gov.pk)"
+title: "Murad Amir Shah VS The State"
+judge: "Former Honourable Justice Mr. Justice Riaz Ahmad Khan"
+citation: "2014 PCRLJ 901"
+status: "approved for reporting"
+subjects: "Misc; under section 561-A, Cr.P.C, under sections 324, 109, 34, 336-B, P.P.C, Criminal Procedure Code (Cr.P.C) 1898--30 , Criminal Procedure Code (Cr.P.C) 1898--34 , Pakistan Penal Code 1860--336-B ,; Petition Us 561-A Cr.PC against order of session judge for reture back case to trial court, Offences U/s 336-B, 324, 109, 34 PPC"
+page: "https://mis.ihc.gov.pk/frmJgmnt.aspx?jgs=1"
+---
+
+# Murad Amir Shah VS The State
+
+Criminal Miscellaneous-42-2014 (Islamabad High Court, 2014-04-15)
+
+FORM NO.HCJD/C TADGMENT SHEET IN THE ISLAMABAD HIGH COURT,
+ISLAMABAD
+JUDICIAL DEPARTMENT
+
+Murad Amir Shah.
+
+Crl. Misc. No.42-M of 2014
+Versus The State.
+
+Date of hearins:
+
+15.04.2014
+
+Petitioner bv:
+
+Mr Jan Muhammad Khan, Advocatefor the petitioner.
+
+Respondents bv:-
+
+Raja Khalid Mehmood Khan, Standing Counsel Mr Nusrat Ali SL
+
+RiazAhmed Khan, J:-
+
+This judgment is directed to dispose
+
+of petition under Section 561-A Cr.P.C. filed against the order of learned Sessions
+
+Judge West, Islamabad, dated I 8-05-2013.
+
+2. Brief facts of the case are that the petitioner / complainant lodged FIR No.
+33 dated 23-01-20t3, under Sections 324, lo9, 34 ppc police Station Golra,
+Islamabad, alleging therein that the accused / respondents had thrown acid on the petitioner, as a result of which his face and right hand had been effected. Main accused was arrested on the spot; whereas other accused had made his escape good. Originally the case was registered under Sections 324134 PPC. Challan was submitted in the Court and the learned Judicial Magistrate Section-3O, (West) Islamabad, at the time of framing of charge, added Section 336-8 ppC. Since the punishment provided under Section 336-8 PPC is Imprisonment for Life but not less than 14 years, so the learned Magistrate sent the case to learned Sessions Judge, (West) Islamabad for trial as the same was triable by the leamed Sessions Judge. Learned Sessions Judge vide impugned order sent the case back to the Magistrate for trial and the said order has been impugned in the present petition.
+3. Contention of learned counsel for the petitioner is that the case was triable
+by the learned Sessions Judge and order of sending back the case to the
+
+
+Crl. Misc. 42-Mof 2014.
+
+2
+
+Magistrate was illegal. It was further submitted that once the case was entrusted to
+the Sessions Judge, it could not be sent back, as the only way to send the case
+back to the Magistrate, was to set aside the order and remand the case.
+4. On the other hand, leamed Standing Counsel admitted that the case was
+triable by the learned Sessions Judge and the order of sending back the case to the leamed Magistrate was not legal.
+5. I have heard learned counsel for the parties and have perused the record. 6. Under Section 30 Cr.P.C. any Magistrate with the powers of Section-3g, is
+authorized to try any case, where the sentence is not death. However Section 34
+Cr'P.C. puts embargo on the Magistrate that the Magistrate cannot award sentence
+exceeding seven years. In the present case, Section 336-B ppC was added wherein minimum punishment is 14 years and learned Magistrate, could not
+award such punishment. The case was exclusively triable by the leamed Sessions Judge and as such the order of sending the case back to the Court of Magistrate was illegal.
+7. In the circumstances, impugned order is set aside with the direction that
+the case be entrusted to the Court of Sessions Judge for trial in accordance with
+law and rules.
+
+8. In view of above mentioned facts, petition stands accepted.
+
+Approved for reporting.
+Asad IV*
+
+an) Judge
+Uploaded By : Engr. Umer Rasheed Dar
