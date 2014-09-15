@@ -1,0 +1,50 @@
+---
+court: "Islamabad High Court"
+date: 2014-09-15
+number: "Custom Reference-28-2014"
+url: "https://mis.ihc.gov.pk/attachments/judgements/Custom_Reference_No._28_of_2014_636790948605649479.pdf"
+source: "Islamabad High Court, judgments register (mis.ihc.gov.pk)"
+title: "M/s Pakistan Myasthenic Welfare Organization VS Customs Appellate Tribunal Islamabad etc"
+judge: "Former Honourable Chief Justice Mr. Justice Athar Minallah"
+status: "important judgment"
+page: "https://mis.ihc.gov.pk/frmJgmnt.aspx?jgs=1"
+---
+
+# M/s Pakistan Myasthenic Welfare Organization VS Customs Appellate Tribunal Islamabad etc
+
+Custom Reference-28-2014 (Islamabad High Court, 2014-09-15)
+
+HCJD/C-121
+ORDER SHEET ISLAMABAD HIGH COURT
+ISLAMABAD
+Custom Reference No.28/2014
+
+M/s Pakistan Myasthenic Welfare Organization Versus
+Customs Appellate Tribunal, etc.
+
+S. No. of order / Proceeding
+
+Date of hearing
+
+Order with signature of Judge, and that of parties or counsel, where necessary.
+
+1)
+
+15-09-2014
+
+Mr Sikandar Naeem Qazi Advocate for petitioner.
+
+Brief facts of the case are that the petitioner, which is a charitable institution, imported one used Toyota Noah X, Model 2003 from U.A.E. and filed Goods Declaration on 26-04-2012 for clearance of the said vehicle as ambulance. The vehicle was physically examined and it was found that the facilities required for ambulance were missing, therefore, the vehicle was seized under S. 168 of the Customs Act, 1969 for violation of Section 32 & 178 of the Customs Act, 1969 read with Appendix-B of Import Policy Order 2009 & Sr. No.116 of CGO-12 of 2002 dated 15.06.2002, punishable under Section 156(1)(9)&(14) read with SRO-450(1)/2001, dated 18-06-2001. Accordingly, show-cause notice dated 18-07-2012 was issued. The matter was adjudicated by the learned Additional Collector, who vide order-in-original dated 24-08-2012 ordered for confiscation of the seized vehicle. Feeling aggrieved of the same, the petitioner filed appeal before learned Customs Appellate Tribunal, but the same was dismissed vide judgment dated 09-04-2014. Having no other alternative, the petitioner filed the present reference.
+
+2. After hearing learned counsel for the petitioner and appreciating judgment passed by the learned Appellate Tribunal, we are satisfied that no question of law has been
+
+
+Wajid
+
+surfaced. Learned counsel for the petitioner failed to point out any question which could be envisaged from the impugned judgment, therefore, instant reference is dismissed in limine.
+
+(ATHAR MINALLAH) JUDGE
+
+(SHAUKAT AZIZ SIDDIQUI) JUDGE
+
+Uploaded By: Zulqarnain Shah
