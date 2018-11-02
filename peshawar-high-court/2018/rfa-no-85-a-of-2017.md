@@ -1,0 +1,290 @@
+---
+court: "Peshawar High Court"
+date: 2018-11-02
+number: "RFA No. 85-A of 2017"
+url: "https://www.peshawarhighcourt.gov.pk/PHCCMS/judgments/RFA-85-of-2017.pdf"
+source: "Peshawar High Court, reported judgments (peshawarhighcourt.gov.pk/PHCCMS)"
+title: "Collector Land Acquisition Vs Shah Sultan"
+status: "reported judgment"
+subjects: "Criminal; Land acquisition. Determination of amount of compensation."
+page: "https://www.peshawarhighcourt.gov.pk/PHCCMS/reportedJudgments.php"
+---
+
+# Collector Land Acquisition Vs Shah Sultan
+
+RFA No. 85-A of 2017 (Peshawar High Court, 2018-11-02)
+
+I
+
+JUDGMENT SHEET PESHAIYAR HIGH COURT ABBOTTABAD BENCH
+IUDICIAL DEPARTMENT
+R.F.A No.85- N2017. JUDGMENT
+Date of hearing 02.11.2018.
+Petitioner by: Mr. Tahir Faraz Abbasi, Advocate.
+Respondent in person.
+
+SYED MUHAMMAD ATTIOAE SHAH, J.- ThE
+
+appellants through the instant appeal have called into
+
+question the validity and legality ofjudgment and decree
+
+passed by the learned Referee Judge/Additional District
+
+Judge-II, Haripur dared 21.06.2017, whereby while
+partially accepting the objection petition of the respondent/objector, held him entitled to receive
+compensation as per Ex CW-1/1 i.e' the average price of
+the land in question in the year 20llll2, along with 15 %
+
+compulsory acquisition charges and 60/o simple interest
+
+from the date oftaking possession till payment'
+
+2.
+
+Brieffacts ofthe case are that the land ofthe
+
+petitioner comprised in Khasra Nos. 520, 521,89, 106,
+
+105,312,92 and96 of Mauza Amgah, Tehsil & District
+
+(
+
+Haripur was acquired by the appellant for Hassan Abdal-
+
+
+2
+
+Havelian-Mansehra Expressway (E-35) through award
+No. 31 dated 26.06.2012. In the said award the
+
+compensation of the acquired land was fixed in the light
+of one year average for the year 200912010. Feeling
+
+aggrieved, the land owner/respondent filed objection
+
+petition claiming therein that the price of land is much
+
+higher than the one assessed by the acquiring department
+
+keeping in view the location and future potentiality and
+prayed for fixation of price of acquired land as
+
+Rs.8,00,000/- per Kanal. The said objection petition was
+
+referred to the leamed Referee Judge for adjudication. The
+leamed Referee Judge, on receipt of objection petition, summoned the respondents who put appearance and contested the same on various legal as well as factual grounds. After framing issues and recording pro and contra evidence, the leamed Referee Judge partially
+allowed the objection petition through impugned
+
+judgment and decree dated21.06.2017, by enhancing the
+
+amount of compensation as per Ex CW- 1/1 (one year
+
+average for the year 20lll20l2) as under:-
+
+S. No
+
+Kind of Land
+
+Rate per Marla Rate per Kanal
+
+(Rs.)
+
+(Rs.)
+
+I
+
+Baari
+
+13,348152
+
+266,970140
+
+2
+
+Maira
+
+5933112
+
+t18,662140
+
+)
+
+Rakkar Kalsi
+
+29661s6
+
+59,33120
+
+4
+
+Kund
+
+8899/68
+
+t77,993/60
+
+(
+
+5
+
+Ghair Mazroha
+
+t483128
+
+29,665160
+
+
+J
+
+Feeling aggrieved, the appellants have filed
+
+instant appeal.
+
+3.
+
+Arguments heard and record of the case was
+
+perused with valuable assistance of leamed counsel for the
+
+partles.
+
+4
+
+Perusal of record reveals that Award under
+
+Section 11 of the Land Acquisition Act, 1894 was issued
+on 26.06.2012 whereby the landed propefty of the
+respondent was acquired from Mauza Aamgah, Tehsil &
+
+District Haripur. In the said Award, the worthy collector, while assessing the market value of the land, has relied
+
+upon one-year average price of the land from 26.03.2009 to 26.03.2010 (Ex RW-1/5) according to which the price
+of different kinds of land was assessed as tabulated
+
+below:-
+
+S. No.
+
+Kind of Land
+
+1
+
+Baari
+
+2
+
+Maira
+
+)
+
+Rakkar Kalsi
+
+4
+
+Kund
+
+5
+
+Ban
+
+adeem
+
+6
+
+Ghair Mazroha
+
+Rate per Marla (Rs.)
+8561.32 2853.77 1426.88 4280.66 713 .44 713.44
+
+Rate per Kanal (Rs.)
+171226.4 57075.4 28537.6 8s613.2 14268.8 14268.8
+
+Patwari Halqa (OW-1) produced revenue record in
+
+respect of the acquired property, according to which the
+
+property acquired from the respondent was of Bari, Kund,
+
+(
+
+Maira & Banjar Qadeem types total measuring 2 Kanals
+
+
+4
+
+and 15 Marlas. The respondent objector though claimed
+
+that the acquired property was having the much higher rate
+than the one assessed by the Collector, however, the
+mutations produced by the Patwari Halqa (OW-1) show
+
+that the claim ofthe respondent for fixation ofprice ofthe
+
+acquired land at the rate ofRs. 800,000/- per Kanal is not justified. However, since the Award was announced in the
+
+year 2012, therefore,, the worthy Collector was required to
+
+have assessed the price of land in the light of one-year
+
+average for that very year, in the light of amendment made
+in Section 23 of The Khyber Pakhtunkhwa Land
+
+Acquisition Act, 1894 through Khyber Pakhtunkhwa
+
+Ordinance No. XVII of 2001, which is reproduced below
+
+for ease reference:-
+
+"23. (l) In determining the amount
+
+of compensation to be awarded for land acquired under this Act the Court shall take into consider
+
+consideration:-
+
+L[fiarsntdly,atthethmeardkeatt-evalouef
+
+of the
+taking
+
+-- possession of the land.l "
+
+5
+
+The aforementioned amendment in Section
+
+23 of the Land Acquisition Act, 1894, clearly envisages that the price of the land would be assessed in the light of
+
+market value of the land prevailing at the time of taking its
+
+(
+
+possession. Admittedly, the appellants have taken
+
+
+5
+
+possession ofthe acquired land in the year 20 12, therefore,
+
+the leamed Referee Judge was justified to enhance the
+
+compensation of the land in the light of one-year average
+
+for the year 201112012.
+
+6.
+
+Learned counsel for the appellant has failed
+
+to point out any misreading, nor-reading of evidence or
+any legal or jurisdictional error in the impugned judgment passed by the leamed Referee Judge, therefore, appeal in
+
+hand being devoid of any merits, stands dismissed'
+
+UNCED 02.11.2018.
+
+J lM
+
+Tujail/r
+
+Han'ble Justice $'ed Muhat mad Attique Shah'
