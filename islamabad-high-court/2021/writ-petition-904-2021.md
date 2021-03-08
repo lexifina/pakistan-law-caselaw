@@ -1,0 +1,97 @@
+---
+court: "Islamabad High Court"
+date: 2021-03-08
+number: "Writ Petition-904-2021"
+url: "https://mis.ihc.gov.pk/attachments/judgements/127740/1/W.P._No.904_of_2021_Muhammad_Anwar_Vs._Learned_ADJ_Islamabad_and_others_637509823377717780.pdf"
+source: "Islamabad High Court, judgments register (mis.ihc.gov.pk)"
+title: "Muhammad Anwar VS Learned ADJ etc"
+judge: "Honourable Mr. Justice Miangul Hassan Aurangzeb"
+status: "important judgment"
+subjects: "Miscelleneous, Other; Plaintiff of an order 37 suit is aggrived of dismissal of suit u/o 7 rule 11 for non deposit of court fees"
+page: "https://mis.ihc.gov.pk/frmJgmnt.aspx?jgs=1"
+---
+
+# Muhammad Anwar VS Learned ADJ etc
+
+Writ Petition-904-2021 (Islamabad High Court, 2021-03-08)
+
+ORDER SHEET IN THE ISLAMABAD HIGH COURT, ISLAMABAD
+JUDICIAL DEPARTMENT
+W.P.No.904 of 2021 Muhammad Anwar Versus
+Learned ADJ Islamabad (East) and another
+
+S. No. of order/ proceedings
+
+Date of order/ proceedings
+08.03.2021
+
+Order with signature of Judge and that of parties or counsel where necessary.
+Mr. Muhammad Akhlaq Awan, Advocate for the petitioner
+
+Through the instant writ petition, the
+
+petitioner, Muhammad Anwar, impugns the order
+
+dated 27.01.2021 passed by the Court of the
+
+learned Additional District Judge, Islamabad,
+
+whereby the plaint in his suit under Order XXXVII
+
+C.P.C. was rejected for not affixing Court fee with
+
+the suit.
+
+2. The impugned order shows that the learned
+
+Trial Court passed the impugned order after
+
+having granted several opportunities to the
+
+petitioner to make good the deficiency in the
+
+Court fee. Since the impugned order is well
+
+reasoned, and does not suffer from any
+
+jurisdictional error, interference with the same is
+
+not warranted.
+
+3. The rejection of the plaint on account of
+
+deficient Court fee does not place a bar on the
+
+petitioner from instituting a fresh suit. Since the
+
+suit instituted by the petitioner was not decided
+
+on merits, he would be at liberty to institute a
+
+fresh suit subject to law. In this regard, reference
+
+may be made to the law laid down by the Hon'ble
+
+Supreme Court in the case of Mian Khan Vs.
+
+Aurangzeb (1989 SCMR 58) paragraph 11
+
+whereof is reproduced herein below:-
+
+“11. The previous suit was admittedly not decided on merits and only the plaint was rejected under Order VII, rule 11 C.P.C. without determining the amount of deficient court-fee which the Court was bound to determine. If a
+
+
+plaint is rejected under Order VII, rule 11 C.P.C., plaintiff is not precluded from presenting fresh plaint in respect of the same cause of action in view of the provision of rule 13 of Order VII C.P.C., provided the right of action is not barred by any law. Since a fresh suit can be filed after the rejection of the plaint, the principle of res judicata is not applicable as there is no adjudication in the case where the plaint, is rejected. The decision of the Court under Order VII rule 11 rejecting the plaint is not on merits. In order to apply the principle of res judicata it is necessary to show that there was a decision finally granting or withholding the relief sought. In the case of Sheosagar Singh and others v. Sitaram Singh and others (24 I.A. 50), the Privy Council observed that to support of a plea of res judicata it is not enough that the parties are the same, and that the same matter is in issue. The matter must have been "heard and finally decided".”
+4. Furthermore, in the case of Mst. Kaniz
+Fatima Vs. Member (Revenue), Board of Revenue,
+Punjab Lahore (PLD 1973 Lahore 495), it has been
+held inter alia as follows:
+“The decision of the Court under Order VII, Rule 11 rejecting the plaint is not on merits, because the suit in such a case vertually does not come before the Court for disposal on merits but falls out for the reason that preliminary steps to present the suit before the Court properly and effectively were not taken by the plaintiff. The principle of res judicata cannot be pressed into service unless the matter had been heard and finally decided. In order to invoke the principle of res judicata it is necessary to show that there was a decision finally granting or withholding the relief sought.”
+5. Law to the said effect is also laid down in
+the cases of Muhammad Ali etc. Vs. Province of
+Punjab etc. (2009 SCMR 1079) and Abdul Hameed
+Vs. Dilawar Hussain alias Bhalli (2007 SCMR 945).
+6. In view of the above, the instant petition is
+dismissed in limine.
+(MIANGUL HASSAN AURANGZEB) JUDGE
+Sultan*
