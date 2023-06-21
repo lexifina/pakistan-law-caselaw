@@ -1,0 +1,281 @@
+---
+court: "Peshawar High Court"
+date: 2023-06-21
+number: "RFA No. 01-B of 2022"
+url: "https://www.peshawarhighcourt.gov.pk/PHCCMS/judgments/RFA-No.-01-B-2022.pdf"
+source: "Peshawar High Court, reported judgments (peshawarhighcourt.gov.pk/PHCCMS)"
+title: "Inayat Ullah Vs Mst. Safia Begum"
+citation: "2024 CLC 1793"
+status: "reported judgment"
+subjects: "Civil; The Khyber Pakhtunkhwa Enforcement of Women\\'s Property Right Act, 2019---S. 4,6 and 7--Complaint before the Ombudsperson--S.8 Appeal against--Any woman deprived of her ownership or possession of property to file complaint to the ombudsperson, subject to condition, if no proceedings are pending before a Court of law---ombudsperson , after summary inquiry comes to know that the matter requires in depth inquiry or detailed recording of evidence or intricate adjudication, shall formulate a reference and forward the same to the Civil Court of competent jurisdiction for decision. The respondents have already approached the civil court with two separate suits, one for shares in rent and another for partition of property, which requires detailed recording of evidence, hence impugned order being in derogation of express provision of sections 4, 6 and 7 of the Act was not sustainable---Appeal was accepted in circumstances, with the direction to the ombudsperson to proceed inaccordance with law."
+page: "https://www.peshawarhighcourt.gov.pk/PHCCMS/reportedJudgments.php"
+---
+
+# Inayat Ullah Vs Mst. Safia Begum
+
+RFA No. 01-B of 2022 (Peshawar High Court, 2023-06-21)
+
+IN THE PESHAWAR HIGJ COURT,
+BANNU BENCH.
+(Judicial Departrnent)
+RFA No.01-B of 2022
+Inayatullah etc.
+Vs. Mst. Safra Begum.
+
+JUDGEMENT
+
+Date of hearing: Petitioner by: Respondent by:
+
+21.06.2023 Mr. Abid Anwar Khanak advocate.
+Mr. Muhammad W ar Alam advocate.
+
+*+**r+*++*+* *** ** * *** ***
+FAZAL SUBHAN. J.--- Instant is an appeal under
+
+section 8 of the Khyber Pakhtunkhwa Enforcement of
+
+Women's Property Rights Act, 2019, (Act) through
+
+which appellants have challenged order dated 19.11.2019
+
+of the Ombudsperson Khyber Pakhtunkhwa directing the
+
+Deputy Commissioner, Karak for conducting partition
+proceedings and handing over possession to the
+
+complainant/ respondents.
+
+2
+
+Facts of the case are that the respondents
+
+No.l and 2 filed a complaint No.6-40l2020 before the
+
+leamed Ombudsperson Khyber Pakhtunkhwa, Peshawar,
+
+claiming to be legaV shari Legal heirs of deceased Gul Nawaz and are entitled to 2/8 shares in the property,
+
+described in the heading of the complaint, situated at
+Takht-e-Nasrati, District Karak. After filing of the
+
+
+-2-
+complaint the present appellants were served with notice,
+where after appellants No.l and 2 and Legal Heirs of Muhammad Saeed appeared and filed their written
+statement, and through order dated 23.09.2021, the
+Deputy Commissioner, Karak was directed to submit
+inquiry report in the matter. On30.09.2021, the Deputy Commissioner, Karak submitted inquiry report along
+with Goshwara Malkiyat, wherein shares of the
+complainants have been determined. The Ombudsperson
+Khyber Pakhtunkhwa, Peshawar, vide impugned order dated 18.11.2021, directed the Deputy Commissioner, Karak to depute Tehsildar for calling both the parties, visiting of spot and preparation of Naqsha Alif, Bay and
+Jeem and then handing over the possession to the complainant. Aggrieved from the said order the
+appellant have filed this appeal on the grounds, inter alia, that the impugned order is the result of misreading and
+non-reading of available record and it suffers from material illegality and inegularity. It was further
+contended that the appellants have already annexed the
+recorded of the suits filed by respondents No.l and 2
+before the Civil Judge, Takht-e-Nasrati, District Karak, in respect of the same property and the stay application
+of the respondent No.1 and 2 has been concurrently
+dismissed by the leamed Civil Judge-II, and Additional
+
+
+-3-
+
+District Judge, TakJrt-e-Nasrati, District Karak, for the
+reason that matter between the parties relates to the
+factual controversy. It was further submitted that the impugned order dated 18.11.2021 is the result of
+partiality for the reason that the contention raised in the written statement have not even been considered at the time of passing the impugned order.
+
+J
+
+Arguments of leamed counsel for the
+
+appellants and that of learned counsel for the respondents
+
+heard and record perused.
+
+4
+
+The respondent No.l and 2 have approached
+
+the leamed Ombudsperson Khyber Pakhtunkhwa
+
+Peshawar, under section 4 of the Act, whereby a women
+
+deprived ofher ownership or possession ofthe property,
+may file complaint to the Ombudsperson, however, specific condition has been mentioned that such complaint has to be entertained, if no proceedings in
+
+Court of law are pending regarding that property. The
+relevant provision of section a(l) and its proviso are
+
+reproduced herein below for convenience.
+
+4.
+
+Complaint to the
+
+Ombudsperson in case no
+
+proceedings in a Court of law are
+
+pending--(1) Any women deprived
+
+of ownership or possession of her
+
+
+-4-
+
+property by ony means may file a
+complaint to the Ombudsperson if
+no proceedings in a Court of law
+are pending regarding that
+property.
+Provided that the
+Ombudsperson, on its own motion
+or on a complaint filed by any person including a non-
+governmental organization, may
+also initiate action under sub-
+section(l) in relation to the ownership or possession of a women's property, if no
+proceedings are pending in a court
+in respect ofthat property.
+
+Section 7 of the same Act, also relates to the
+complaint before the Ombudsperson in case of
+proceedings in a Civil court, which is as follows:
+
+7.
+
+Complaint to the
+
+Ombudsperson in case
+
+proceedings in a Court of law are
+pending.-- (l) Where proceedings
+
+in a Court of law are pending in
+relation to the ownership or
+
+possession of any property claimed
+
+to be owned by a women, she may
+file a complaint under this sub-
+
+section to the Ombudsperson:
+
+
+-5-
+
+Provided that the
+Ombudsperson, on its own motion
+or on a complaint filed by any person including a non-
+governmental organization may
+also initiate action under sub-
+section (I) in relation to the ownership or possession of a woman's property, even ,f
+proceedings are pending in a court
+in respect ofthat property.
+
+5
+
+As per Section 7(l) of the Act, Proviso, the
+
+Ombudsperson on gaining knowledge on its own motion
+
+or on a complaint filed by any person, may also initiate
+action in relation to Sub Section (l) regarding ownership
+or possession of property of a women, even it
+
+proceedings are pending in the court in respect of that
+
+property. Section 6 of the Act, is of much importance and
+
+consideration, which requires an Ombudsperson to make
+
+reference of the complaint to report, in case, the matter
+
+requires in-depth inquiry to the investigation or detailed
+
+recording of evidence or it relates to intricate matters, in
+
+which case the Ombudsperson shall forward a reference
+along with all the reports/ material collected and
+submitted the same to the Civil Court of competent
+
+jurisdiction. In the instant case the respondent No.l and
+
+2, through their complaint had claimed their legal share
+
+
+-6-
+
+in the property, left by Gul Nawaz, their predecessor and
+in their written statement before the leamed Ombudsperson, the appellants have specifically
+
+mentioned in Para No.3, that suit of respondents No.l
+
+and 2 is already pending before the Civil Judge-I, Takht-
+
+e-Nasrati, District Karak, in respect of the same property,
+
+however, the leamed Ombudsperson has not considered
+
+this aspect of the case and passed the impugned order for
+
+partition of the property in dispute and handing over
+
+possession to the respondent No.l and 2. Photocopy of
+
+the Civil suit filed by the respondent No.l and 2 are
+
+already on the file, which shows that in one of the suit
+
+they have claimed recovery ofRs. 8571250/- as rent of
+
+55 shops @ Rs.5000/- per month, since 2009 to 2019,
+
+recovery of cost of litigation Rs. 1,00,000/-(one lac) and
+
+?
+
+court fee Rs. 15000/-, whereas in second suit they have
+
+claimed l2l8 share in the landed properfy described in
+
+the heading of the plaint. They further prayed for permanent injunction and possession by means of
+
+partition and thus in both the suits not only intricate
+question of law and facts are involved, but it also
+
+requires recording of pro and contra evidence from both
+
+sides and in that situation leamed Ombudsperson while
+
+ignoring the provision of sections, 4, 6 md 7 of the Act,
+
+has passed the impugned order in derogation of express
+
+
+-7
+provisions, which in no way is sustainable in the eyes of
+law, for sole reason that question raised in the complaint
+requires thorough investigation and detail recording of
+evidence.
+
+6
+
+In this view of the matter, this appeal is
+
+accepted, the impugned order dated 18.11.2021 is set
+aside and the complaint is remanded to the
+
+Ombudsperson with the direction to proceed with the
+
+same in accordance with law on the subject.
+
+Announced 2t.06.2023
+
+trnS-
+JUDGE
+
+(s.B) Hon'ble Mr. Itlstica Fozdl Sl/'bhsn
+
+.{
+,rffi lut1 (f !\ \nl)
