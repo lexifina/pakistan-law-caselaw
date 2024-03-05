@@ -1,0 +1,40 @@
+---
+court: "Islamabad High Court"
+date: 2024-03-05
+number: "Custom Reference-11-2012"
+url: "https://mis.ihc.gov.pk/attachments/judgements/19198/2/Custom_Ref_No.11_of_2012_638615685037015108.pdf"
+source: "Islamabad High Court, judgments register (mis.ihc.gov.pk)"
+title: "D.G Intelligance & Investigation, FBR VS M/s Khyber Tea & Food Company"
+judge: "Honourable Mr. Justice Babar Sattar"
+citation: "2024 PTD 1049"
+status: "approved for reporting"
+subjects: ",; Custom Reference Not before HCJ (AMJ)"
+page: "https://mis.ihc.gov.pk/frmJgmnt.aspx?jgs=1"
+---
+
+# D.G Intelligance & Investigation, FBR VS M/s Khyber Tea & Food Company
+
+Custom Reference-11-2012 (Islamabad High Court, 2024-03-05)
+
+ORDER SHEET.
+IN THE ISLAMABAD HIGH COURT, ISLAMABAD. JUDICIAL DEPARTMENT.
+Customs Reference No.11 of 2012
+
+S. No. of order/ proceedings
+
+D.G, Intelligence
+Vs.
+M/s Khyber Tea & Food, etc
+Date of Order with signature of Judge and that of order/ parties or counsel where necessary. Proceedings 05.03.2024. Mr. Nouman Ameen Farooqi, Advocate for the
+applicant. Mr. Farhat Nawaz Lodhi, Advocate for respondent No.1.
+
+BABAR SATTAR, J.- Learned counsel for respondent No.1 raised preliminary objections with regard to the maintainability of the reference. He submitted that the reference was not authorized for purposes of section 196(1) of the Customs Act, 1969 as no authorization in writing has been produced by the applicant authorizing the Additional Director to file the instant reference. He then submitted that the original order dated 14.07.2010 was barred by limitation as pursuant to section 179(3) of the Customs Act the order had to be passed within 120 days of the issuance of the show cause notice. The show cause notice was issued on 02.02.2010 and the assessment order was passed after a period of 160 days. 2. In response learned counsel for the applicant submitted that vide CM No.230/2023 the applicant has appended the note sheet, which reflects that the Director (HQs) had authorized Additional Director (HQs) to file the reference and that constitutes authorization for purposes of section 196(1) of the Customs Act. On the question of the original order dated 14.07.2010 having been passed beyond the
+
+
+period of limitation, he states that the department no longer possesses the original record in the matter. Consequently, it has been unable to file any documentation re any extension granted by the Collector or by FBR for purposes of sections 197 and 179 of the Customs Act. 3. It is for the applicant to satisfy the Court that original order dated 14.07.2010, which is sought to be upheld in the reference jurisdiction, was a legal order passed within the time prescribed under section 179(3) of the Customs Act. This has not been done. It appears from the record that the said order was passed 41 days beyond the period prescribed for undertaking the assessment after issuance of the show cause notice. It is now settled by the Supreme Court that an order passed beyond the mandatory period prescribed will not sustain in the eyes of law. Given that this is a legal objection, it can be raised by a party at any point. We consequently find that the reference is based on an order that is not sustainable in the eyes of law and consequently the reference is also not maintainable. 4. A copy of this order is directed to be sent to the Registrar of the Tribunal under the seal of this Court.
+
+(SAMAN RAFAT IMTIAZ) JUDGE
+
+(BABAR SATTAR) JUDGE
+
+R.Anjam.
