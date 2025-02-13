@@ -1,0 +1,155 @@
+---
+court: "Peshawar High Court"
+date: 2025-02-13
+number: "Cr.A No. 07-A of 2025"
+url: "https://www.peshawarhighcourt.gov.pk/PHCCMS/judgments/Cr.A-No.-07-A-of-2025.pdf"
+source: "Peshawar High Court, reported judgments (peshawarhighcourt.gov.pk/PHCCMS)"
+title: "The State Vs Najeeb Ullah"
+citation: "2025 PHC 412; 2025 PCrLJ 1162"
+status: "reported judgment"
+subjects: "Criminal; S. 417(2) Cr.PC, 1898. S.9(a), 11,14 KP Wildlife & Biodiversity (Protection, Preservation, Conservation and Management Act, 2015. (i) Appeal u/s 417(2) Cr,PC against the order of acquittal in a complaint case is incompetent. (ii) Appeal was dismissed being incompetent as well as barred by 125 days."
+page: "https://www.peshawarhighcourt.gov.pk/PHCCMS/reportedJudgments.php"
+---
+
+# The State Vs Najeeb Ullah
+
+Cr.A No. 07-A of 2025 (Peshawar High Court, 2025-02-13)
+
+1
+
+Judgment Sheet
+
+PrsruwAR HIGH COURT. ABBOTTABAD BENCH
+
+JUDICIAL DEPARTMENT
+
+Criminal
+
+No.07-Al2025
+
+The State...
+
+versus
+
+Njeebullah ...
+
+(Appellant) (Respondent)
+
+Present:
+
+Mr. Muhammad Shoaib, learned AAG for the State.
+I
+Nemo being motion case.
+
+Date of hearing: 13.02.2025.
+
+JUDGMENT
+
+Muganrna,q.n TARrO AFRTDTJ.- This criminal
+
+appeal under section 417 (2) Cr.P.C has been
+
+filed by the State against the judgment aird
+order dated 24.07.2024 passed by Forest
+
+Magistrate/Assistant Commissioner Tehsil &
+
+District Battagram whereby the respondent has
+been acquitted in complaint case/challan
+
+No.3.AC (B) dated 19.03.2024 under sectiohs
+
+The 9(a), 71, 14 of
+
+Khyber Pakhtunkhwa
+
+Wildlife 8{. Biodiversity (Protection,
+
+(,lB) 'Hon'ble Mr. Justice Muhammad Tari;q Ailidi'
+
+
+-2-
+
+>r
+Preservation, Conversation and Management
+
+Act,2015
+2. Brief facts as alleged in complaint are
+
+that Sandeep Kumar, Watcher, in his complaint
+
+under section 60 of The Khyber Pakhtunkhwa
+Wildlife & Biodiversity (Protection,
+
+Preservation, Conversation and Managemdnt
+
+$
+
+Act,2Ol5, has alleged that the respondent after
+unlawfully hunting of Kalij Pheasant (a
+protected bird) uploaded his video clips on social media, and has committed an offence
+under the Act. 3. Arguments heard and record perused.
+4. Mr. Muhammad Shoaib, learned AAG
+
+argued that the impugned order of acquittal is
+
+patently illegal, against the law and erroneous.
+5. At the outset, it may be mentioned tliat
+
+the State, instead of filing an application for grant of special leave to appeal, has filed this
+criminal appeal in High Court against the impugned order of acquittal, and therefore,
+
+the same is not maintainable.
+
+(SB) IIon'ble Mr. Justice Muhammad Tariq Afridi'
+
+
+-3-
+6. It is imperative to mention that the
+impugned acquittal order has been passed on
+complaint filed under section 60 of the Wildlife & Biodiversity (Protection,
+Preservation, Conversation and Management Act,2015, whereas, under section 417 (2) and (3) of Cr.P.C the aggrieved person may present an application of special leave to appeal before
+the Lligh Court within 60 days and after
+granting permission, the aggrieved person may
+proceed with the appeal against the acquittal.
+For the sake of convenience section 417 Cr.P.C
+is reproduced as under:-
+417. Appeal in case of acquittal. (1)
+Subject to the provision of sub-section (4),
+the Provincial Government may, in any case,
+direct the Public Prosecutor to present an
+appeal to the High Court from an original or
+appellate order of acquittal passed by any'
+Court other than a High Court.
+(2) If such an order of acquittal is
+passed in any case instituted upon complaint and the High Court, on an application made to it by the complainant in this behalf grants
+special leave to appeal from the order of
+acquittal the complainant may present such an appeal to the High Court.
+(2-A) A Person aggrieved bY the
+order of acquittal passed by any Court other than a High Court, ndY, within thirty days, file an appeal against such order.'
+(SB) FIon'ble Mr. Justice Muhammad Tariq Afridi
+
+
+-4-
+
+7. It is evident from record that the impugned judgment of acquittal dated
+24.07.2024, has been assailed by way of this appeal, filed on 14.01 .2025, which is 125 days
+
+time barred. If this Court allows the appellant to
+either file an application for grant of special leave to appeal under Section 417(2) & (3) of the Criminal Procedure Code 1898, or this
+memorandum of appeal, for the sake of admirristration of dispensation of justice, is
+treated as an application for grant of special leave to appeal, even then, the same being
+
+barred by time, would not be maintainable'
+8. In view of the above, this appeal of State
+
+against the order of aoquittal being incompetent as well as barred by time is disrnissed in limine.
+
+CEI) 13.02.2025
+(Muhammad 'Iariq)
+
+W
+W
+JTTD GE
+
+(SB) IIon'ble Mr. Justice Muhammoci Tariq Afridi..
